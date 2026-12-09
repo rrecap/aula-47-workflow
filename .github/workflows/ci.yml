@@ -30,4 +30,4 @@ jobs:
 
       # Runs a set of commands using the runners shell
       - name: Dizer olá
-        run: eho Hello, world! commit ${{ github.sha }}
+        run: echo Hello, world! commit ${{ github.sha }}
